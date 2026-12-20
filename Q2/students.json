@@ -1,0 +1,25 @@
+[
+    {"name":"Amit","score":78},
+    {"name":"Sumit","score":67},
+    {"name":"Amisha","score":82},
+    {"name":"Tanishq","score":99},
+    {"name":"Karan","score":71},
+    {"name":"Riya","score":12},
+    {"name":"Ved","score":24},
+    {"name":"Aman","score":179},
+    {"name":"Anup","score":77},
+    {"name":"Ankit","score":null},
+    {"name":"Atisha","score":-78},
+    {"name":"Bittu","score":"abc"},
+    {"name":"Suhani","score":76},
+    {"name":"Ayush","score":null},
+    {"name":"Devesh","score":89},
+    {"name":"Gaurav","score":100},
+    {"name":"Rohan","score":23},
+    {"name":"Harshit","score":"noval"},
+    {"name":"Nikunj","score":null},
+    {"name":"Sayan","score":-1},
+    {"name":"Vivek","score":66},
+    {"name":"Deepak","score":99}
+
+]
